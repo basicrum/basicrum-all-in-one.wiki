@@ -20,6 +20,6 @@ In our beacons we also save the User Agent string and from this string we can ex
 
 We need to enable the user to be able to choose different options from Basic RUM UI and visualize performance metrics and decorate them in different ways. User should be able also fo filter by browser, device and OS and compare different periods. There also will be UI visualization/decoration options like checkboxes for showing median, distribution, time buckets, time range and so on.
 
-### Boomerang Agent Builder
+### [Boomerang Agent Builder](https://github.com/basicrum/backoffice/issues/2)
 
 Simple user interface that allows Basic RUM admin to create compilation of Boomerang JS + Plugins. There will be a input field where the admin can specify and configure endpoint used by Boomerang JS to send beacon data. In order to honor Boomerang JS developers we will show links for Boomerang JS documentation. We also will have page that generates JS recipe for including Boomerang JS.
