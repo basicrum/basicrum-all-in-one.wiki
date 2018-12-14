@@ -23,3 +23,11 @@ We need to enable the user to be able to choose different options from Basic RUM
 ### [Boomerang Agent Builder](https://github.com/basicrum/backoffice/issues/2)
 
 Simple user interface that allows Basic RUM admin to create compilation of Boomerang JS + Plugins. There will be a input field where the admin can specify and configure endpoint used by Boomerang JS to send beacon data. In order to honor Boomerang JS developers we will show links for Boomerang JS documentation. We also will have page that generates JS recipe for including Boomerang JS.
+
+### Page Types configurator
+
+There will be a section for adding common page types e.g. product, cart, my account, checkout and so on. We will have input fields for: page type label, page url and one extra field use for condition which could be regular expression, contains or equals. The configure page types will be represented in dropdown different sections like Diagram Builder, Revenue estimator and so on.
+
+### Revenue Estimator
+
+There will be a section that will allow Basic RUM users to generate report that shows estimate about expected revenue when performance/load times get improved. There will be a table which shows estimation when we reduce time to first paint with 0.2, 0.4, 0.6, 0.8 and 1 sec. Also the graphic will show expected bounce rate when load time is improved.
