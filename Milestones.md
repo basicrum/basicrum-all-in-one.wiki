@@ -12,7 +12,7 @@ For the alpha version we will have basic authentication implementation that will
 
 There will be very simple waterfall diagram that represents start time and duration. We will not show redirect, connection, ssl handshake and time to first byte. In another iteration we can extend it and show more information but so far we will keep it as it is because we want to keep less data in our DB.
 
-### Device, browser and OS recognition/icons/filters
+### [Device, browser and OS recognition/icons/filters](https://github.com/basicrum/backoffice/issues/8)
 
 In our beacons we also save the User Agent string and from this string we can extract information about device, browser and OS. We can sore this data in our database and later use it for visualization in Basic RUM user interface. We can display this information in similar way how Matomo does it.
 
