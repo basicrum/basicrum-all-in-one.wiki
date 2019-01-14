@@ -24,7 +24,7 @@ We need to enable the user to be able to choose different options from Basic RUM
 
 Simple page where we have a form with calendar date picker and text input. This form will help us manually to write on which date what was released. The idea is that in other parts of the application where we generate diagrams we can use the information about releases and mark with vertical lines when a release has happened. This will be helpful to see if a performance regression was created.
 
-### Performance over time
+### [Performance over time](https://github.com/basicrum/backoffice/issues/9)
 
 A page where have visualized the website performance for last months. At X axis we will show time period (days) and at Y axis we will show the median value of performance metric. So far we will show TTFP and TTFB. The diagrams will look like:
  * Aggregated for all pages and devices
