@@ -24,7 +24,7 @@ In our beacons we also save the User Agent string and from this string we can ex
 
 We need to enable the user to be able to choose different options from Basic RUM UI and visualize performance metrics and decorate them in different ways. User should be able also fo filter by browser, device and OS and compare different periods. There also will be UI visualization/decoration options like checkboxes for showing median, distribution, time buckets, time range and so on.
 
-### Release configuration
+### [Release configuration](https://github.com/basicrum/backoffice/issues/10)
 
 Simple page where we have a form with calendar date picker and text input. This form will help us manually to write on which date what was released. The idea is that in other parts of the application where we generate diagrams we can use the information about releases and mark with vertical lines when a release has happened. This will be helpful to see if a performance regression was created.
 
