@@ -39,7 +39,7 @@ A page where have visualized the website performance for last months. At X axis 
 
 Simple user interface that allows Basic RUM admin to create compilation of Boomerang JS + Plugins. There will be a input field where the admin can specify and configure endpoint used by Boomerang JS to send beacon data. In order to honor Boomerang JS developers we will show links for Boomerang JS documentation. We also will have page that generates JS recipe for including Boomerang JS.
 
-### Page Types configurator
+### [Page Types configurator](https://github.com/basicrum/backoffice/issues/11)
 
 There will be a section for adding common page types e.g. product, cart, my account, checkout and so on. We will have input fields for: page type label, page url and one extra field use for condition which could be regular expression, contains or equals. The configure page types will be represented in dropdown different sections like Diagram Builder, Revenue estimator and so on.
 
