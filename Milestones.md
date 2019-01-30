@@ -8,6 +8,10 @@ At that stage we try to keep it simple and not invest much time in functionaliti
 
 Below we have all the main functionalities we are going to have in our alpha version. So far a lot of things are completed in sense of showing progress but indeed this is not a good base for long term development. There is a lot of logic in controllers (a.k.a. fat controllers), there is not clear strategy how we will organize data providers and also there is unified way of how we build the diagrams (sometimes we get JSON over AJAX and we use it to generate a diagram and another time we get all the data in the HTML and the diagram is being generated with JS). We will need to cleanup the architecture and standardize how we do things in order to have clear way how features are being implemented.
 
+### [Bounce Rate Diagram](https://github.com/basicrum/backoffice/issues/16)
+
+It is a must to have a concept like Bounce Rate in Basic RUM. This will be one of the common business metrics that users of the system will need. We will check for sessions that have only one visit and we will mark them as bounce if they have more than one visit in certain period we will mark them as non bounced sessions. We will rely mostly on 2 DB fields navigation_timings.created_at and navigation_timings.guid
+
 ### [Dashboard](https://github.com/basicrum/backoffice/issues/12)
 
 Dashboard page will be experimental and it will contain diagrams which aim is to show trends and performance changes. The idea so far is to show visits segmentation by device for last 3 months, show performance tends for current vs. previous week. Also we will have basic interface that shows waterfall diagrams for last e.g. 400 page visits.
