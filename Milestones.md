@@ -4,7 +4,7 @@ List of milestones and commitment for delivery at certain dates:
 
 At that stage we try to keep it simple and not invest much time in functionalities that are not crucial for the task that Basic RUM solves.
 
-### Refactoring and architecture fixes
+### [Refactoring and architecture fixes](https://github.com/basicrum/backoffice/issues/17)
 
 Below we have all the main functionalities we are going to have in our alpha version. So far a lot of things are completed in sense of showing progress but indeed this is not a good base for long term development. There is a lot of logic in controllers (a.k.a. fat controllers), there is not clear strategy how we will organize data providers and also there is unified way of how we build the diagrams (sometimes we get JSON over AJAX and we use it to generate a diagram and another time we get all the data in the HTML and the diagram is being generated with JS). We will need to cleanup the architecture and standardize how we do things in order to have clear way how features are being implemented.
 
