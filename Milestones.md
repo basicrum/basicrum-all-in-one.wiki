@@ -1,6 +1,31 @@
 List of milestones and commitment for delivery at certain dates:
+(sorted from newest to oldest)
 
-## 2019/03/31 (Release alpha version)
+## 2019/04/30 (Online demo)
+
+I completed the alpha version which honestly still looks like a proof of concept but we are getting there ;)
+
+Now it's time to have an online demo from which we can test and gather feedback from WPO community.
+
+Here is a list of tasks that should be finished in order to have nice and smooth presentation:
+
+### Dashboard changes
+
+The dashboard is the first thing that the visitors will see and we all know that first impression matters when we talk about web. As I am already collecting real data from a client's website I decided to show obfuscated version of this data and display a KPI of this client.
+
+The dashboard will have new 2 diagram on first row:
+* Bounce Rate vs. Start Render.
+* Aggregated number of visits in last month separated by device.
+
+### Diagram Builder changes
+
+Currently the input elements/controls take very big part above the fold but actually the most important element on this page is the actual diagram. I am planning to have a dropdown area which will contain the filters. On hover this area will expand and will cover the diagram area.
+
+### Waterfall page
+
+There will a page which will have various filters similar to diagram builder page. When an admin filters and there a results we will have a table where the admin will be able to choose a page view that will be instantly rendered in a waterfall diagram.
+
+## 2019/03/31 (Release alpha version) (delayed by 22 days)
 
 At that stage we try to keep it simple and not invest much time in functionalities that are not crucial for the task that Basic RUM solves.
 
