@@ -25,6 +25,10 @@ Currently the input elements/controls take very big part above the fold but actu
 
 There will a page which will have various filters similar to diagram builder page. When an admin filters and there a results we will have a table where the admin will be able to choose a page view that will be instantly rendered in a waterfall diagram.
 
+### Feedback button
+
+We need a feedback button which after clicked shows a feedback form. The visitors will be able to write their feedback in this form but also the complete HTML of the page they see will be send to remote location in order to be able to reproduce what do they see on their screens.
+
 ## 2019/03/31 (Release alpha version) (delayed by 22 days)
 
 At that stage we try to keep it simple and not invest much time in functionalities that are not crucial for the task that Basic RUM solves.
