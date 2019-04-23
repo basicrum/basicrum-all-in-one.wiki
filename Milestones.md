@@ -9,7 +9,7 @@ Now it's time to have an online demo from which we can test and gather feedback 
 
 Here is a list of tasks that should be finished in order to have nice and smooth presentation:
 
-### Dashboard changes
+### [Dashboard changes](https://github.com/basicrum/backoffice/issues/21)
 
 The dashboard is the first thing that the visitors will see and we all know that first impression matters when we talk about web. As I am already collecting real data from a client's website I decided to show obfuscated version of this data and display a KPI of this client.
 
