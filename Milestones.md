@@ -17,7 +17,7 @@ The dashboard will have new 2 diagram on first row:
 * Bounce Rate vs. Start Render.
 * Aggregated number of visits in last month separated by device.
 
-### Diagram Builder changes
+### [Diagram Builder changes](https://github.com/basicrum/backoffice/issues/22)
 
 Currently the input elements/controls take very big part above the fold but actually the most important element on this page is the actual diagram. I am planning to have a dropdown area which will contain the filters. On hover this area will expand and will cover the diagram area.
 
