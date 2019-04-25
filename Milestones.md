@@ -21,7 +21,7 @@ The dashboard will have new 2 diagram on first row:
 
 Currently the input elements/controls take very big part above the fold but actually the most important element on this page is the actual diagram. I am planning to have a dropdown area which will contain the filters. On hover this area will expand and will cover the diagram area.
 
-### Waterfall page
+### [Waterfall page](https://github.com/basicrum/backoffice/issues/23)
 
 There will a page which will have various filters similar to diagram builder page. When an admin filters and there a results we will have a table where the admin will be able to choose a page view that will be instantly rendered in a waterfall diagram.
 
