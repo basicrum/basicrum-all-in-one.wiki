@@ -1,6 +1,14 @@
 List of milestones and commitment for delivery at certain dates:
 (sorted from newest to oldest)
 
+## 2019/06/10 SaaS (alpha version)
+
+In order to get more people interested in Basic RUM it think that building a SaaS version is the next logical step to do that. The main point is that SaaS version will reduce significantly the onboarding time but will open room for discussion.
+
+There will be a trial period of probably 1 month and after that users will be able to get an archive of their beacon data. I am not sure about the 1 month period but once we try it then I will have better idea.
+
+In case the requests for the SaaS version are too many then I may stop accepting new requests or ask for a sponsorship because in reality I will pay the cost for infrastructure and this potentially may become pricey.
+
 ## 2019/04/30 (Online demo)
 
 I completed the alpha version which honestly still looks like a proof of concept but we are getting there ;)
