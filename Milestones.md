@@ -1,7 +1,7 @@
 List of milestones and commitment for delivery at certain dates:
 (sorted from newest to oldest)
 
-## 2019/06/10 SaaS (alpha version)
+## 2019/08/01 SaaS (alpha version)
 
 In order to get more people interested in Basic RUM it think that building a SaaS version is the next logical step to do that. The main point is that SaaS version will reduce significantly the onboarding time but will open room for discussion.
 
