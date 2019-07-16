@@ -11,6 +11,8 @@ In case the requests for the SaaS version are too many then I may stop accepting
 
 ## 2019/04/30 (Online demo)
 
+## Check the demo here: [https://demo.basicrum.com/](https://demo.basicrum.com/)
+
 I completed the alpha version which honestly still looks like a proof of concept but we are getting there ;)
 
 Now it's time to have an online demo from which we can test and gather feedback from WPO community.
