@@ -1,5 +1,9 @@
 ## DataFetcher
 
+### Readme
+- [ ] Explain input data format
+- [ ] Explain output data
+
 ### Data Flavors
 - [x] Add Factory
 - [x] DataRows
@@ -32,15 +36,17 @@
 **Features**
 
 - [x] Hash prefixes for Condition fields and parameters. As we are using prepared statements we are utilizing kind of named parameters in Doctrine query builder. We are going to have collisions if we use same condition type more than once. We can prefix each condition named param by adding an object hash in condition name.
+- [ ] AND, OR rules groups for filters.
 
 ### Filters
 
 - [x] Limit Filter
 - [ ] Primary / Flat Table Filter
+- [ ] Linked filters
 
 ### Cleanup
 
-* Delete old references to DataLayer code
+* [x] Delete old references to DataLayer code
 
 ### Input Validation
 
