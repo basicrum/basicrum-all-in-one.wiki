@@ -13,6 +13,8 @@
 - [ ] LandingPagePercentile
 
 ### Conditions
+
+**Classes:**
 - [x] Add Factory
 - [x] Between
 - [x] Contain
@@ -26,6 +28,10 @@
 - [ ] BeginWith
 - [ ] EndsOn
 - [ ] Regex
+
+**Features**
+
+- [ ] Hash prefixes for Condition fields and parameters. As we are using prepared statements we are utilizing kind of named parameters in Doctrine query builder. We are going to have collisions if we use same condition type more than once. We can prefix each condition named param by adding an object hash in condition name.
 
 ### Filters
 
