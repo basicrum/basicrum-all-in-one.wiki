@@ -27,13 +27,19 @@
 
 ### Filters
 
-- [ ] Limit Filter
+- [x] Limit Filter
 - [ ] Primary / Flat Table Filter
+
+### Cleanup
+
+* Delete old references to DataLayer code
 
 ### Input Validation
 
-
+???
 
 ## DataImporter
+
+???
 
 ---
