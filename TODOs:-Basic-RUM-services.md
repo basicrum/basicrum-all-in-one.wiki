@@ -1,7 +1,7 @@
 ## DataFetcher
 
 ### Data Flavors
-- [ ] Add Factory
+- [x] Add Factory
 - [x] DataRows
 - [x] Histogram
 - [x] Count
@@ -13,7 +13,7 @@
 - [ ] LandingPagePercentile
 
 ### Conditions
-- [ ] Add Factory
+- [x] Add Factory
 - [x] Between
 - [x] Contain
 - [x] Equal
