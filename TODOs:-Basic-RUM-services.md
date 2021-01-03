@@ -23,6 +23,8 @@
 - [ ] LessThan
 - [x] NoEqual
 - [ ] In
+- [ ] BeginWith
+- [ ] EndsOn
 - [ ] Regex
 
 ### Filters
