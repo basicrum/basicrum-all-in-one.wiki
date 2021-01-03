@@ -1,8 +1,7 @@
-# TODOs: Basic RUM services 
-
 ## DataFetcher
 
 ### Data Flavors
+- [ ] Add Factory
 - [x] DataRows
 - [x] Histogram
 - [x] Count
@@ -14,16 +13,26 @@
 - [ ] LandingPagePercentile
 
 ### Conditions
+- [ ] Add Factory
 - [x] Between
 - [x] Contain
 - [x] Equal
 - [x] GreaterThanOrEqual
 - [ ] GreaterThan
 - [x] LessThanOrEqual
-- [x] LessThan
+- [ ] LessThan
 - [x] NoEqual
 - [ ] In
 - [ ] Regex
+
+### Filters
+
+- [ ] Limit Filter
+- [ ] Primary / Flat Table Filter
+
+### Input Validation
+
+
 
 ## DataImporter
 
