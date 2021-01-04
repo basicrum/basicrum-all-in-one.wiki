@@ -41,7 +41,7 @@
 ### Filters
 
 - [x] Limit Filter
-- [ ] Primary / Flat Table Filter
+- [x] Primary / Flat Table Filter
 - [ ] Linked filters
 
 ### Cleanup
