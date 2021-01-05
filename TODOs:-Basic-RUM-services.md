@@ -1,4 +1,4 @@
-## DataFetcher
+## c
 
 ### Readme
 - [ ] Explain input data format
@@ -28,7 +28,8 @@
 - [x] LessThanOrEqual
 - [ ] LessThan
 - [x] NoEqual
-- [ ] In
+- [x] In
+- [ ] Not In
 - [ ] BeginWith
 - [ ] EndsOn
 - [ ] Regex
@@ -43,6 +44,12 @@
 - [x] Limit Filter
 - [x] Primary / Flat Table Filter
 - [ ] Linked filters
+- [ ] Linked filters - Cover cases when a linked filer returns empty result and but we have to combine the result with IN for the main table
+- [ ] Linked filters - Think about cases with NOT IN and empty result ... probably do not add the NOT IN part for the main table
+
+### Conventions
+
+- [ ] Think about a naming convention for the linked filter tables
 
 ### Cleanup
 
@@ -55,5 +62,9 @@
 ## DataImporter
 
 ???
+
+## Schema
+
+??? Add Schema "module" that could be used by DataImporter and DataFetcher
 
 ---
