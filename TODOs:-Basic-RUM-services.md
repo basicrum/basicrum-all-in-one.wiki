@@ -15,6 +15,7 @@
 - [x] Min
 - [x] Max
 - [ ] LandingPagePercentile
+- [ ] SingleColumnArray
 
 ### Conditions
 
