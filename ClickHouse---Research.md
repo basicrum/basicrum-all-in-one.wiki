@@ -1,0 +1,3 @@
+1. Low cardinality column instead of an extra dimension tables
+2. clickhouse-local - for running queries on CSV files
+...
