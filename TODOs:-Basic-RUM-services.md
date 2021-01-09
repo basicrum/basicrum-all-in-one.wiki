@@ -62,7 +62,18 @@
 
 ## DataImporter
 
-???
+**ClickHouse oriented setup!**
+
+One big flat table with bunch of time series fields and Low Cardinality fields derived device information from UA string.
+
+Device information:
+* Browser Name
+* Browser Version
+* Device Type (desktop, mobile ...)
+* Manufacturer
+* OS name
+* OS version
+* ? User Agent?
 
 ## Schema
 
