@@ -70,7 +70,7 @@ Device information:
 - [x] Browser Name
 - [x] Browser Version
 - [x] Device Type (desktop, mobile ...)
-- [ ] Manufacturer
+- [x] Manufacturer
 - [ ] OS name
 - [ ] OS version
 - [ ] ??? User Agent ???
